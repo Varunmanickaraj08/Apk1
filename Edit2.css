@@ -1,0 +1,24 @@
+button{
+    background-color: cornflowerblue;
+    color:white;
+    border: none;
+}
+a{
+    text-decoration: none;
+    display: flex;
+    background-color: antiquewhite;
+    color: rgb(0, 7, 7);
+    padding:15px;
+}
+.sub1{
+  display: none;
+}
+.main{
+    display: block;
+    width: 70px;
+    background-color: blanchedalmond;
+    color: blue;
+}
+.main:hover .sub1{
+    display:block;
+}
